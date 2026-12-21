@@ -44,27 +44,27 @@ flowchart TD
 ### 01. Pre-Purchase Workflow
 Manages the journey before purchase with automated actions and follow-up communication.
 
-![Pre-Purchase Workflow](01-pre-purchase-workflow.webp)
+![Pre-Purchase Workflow](01-pre-purchase-workflow.png)
 
 ### 02. Proof Submission Workflow
 Handles submitted purchase proof and starts the verification process.
 
-![Proof Submission Workflow](02-proof-submission-workflow.webp)
+![Proof Submission Workflow](02-proof-submission-workflow.png)
 
 ### 03. Verified Buyer & Bonus Workflow
 Manages verified buyer progression and bonus communication.
 
-![Verified Buyer & Bonus Workflow](03-verified-buyer-bonus-workflow.webp)
+![Verified Buyer & Bonus Workflow](03-verified-buyer-bonus-workflow.png)
 
 ### 04. Booked Call Workflow
 Automates follow-up for booked consultation calls.
 
-![Booked Call Workflow](04-booked-call-workflow.webp)
+![Booked Call Workflow](04-booked-call-workflow.png)
 
 ### 05. Pipeline Stage Movement
 Uses workflow conditions to move contacts through pipeline stages.
 
-![Pipeline Stage Movement](05-pipeline-stage-movement.webp)
+![Pipeline Stage Movement](05-pipeline-stage-movement.png)
 
 ---
 
@@ -73,27 +73,27 @@ Uses workflow conditions to move contacts through pipeline stages.
 ### 06. Sales & Bonus Funnel
 Landing page presenting the offer, product information and purchase journey.
 
-![Sales & Bonus Funnel](06-sales-and-bonus-funnel.webp)
+![Sales & Bonus Funnel](06-sales-and-bonus-funnel.png)
 
 ### 07. Bonus Registration Form
 Captures customer information and directs buyers to the purchase process.
 
-![Bonus Registration Form](07-bonus-registration-form.webp)
+![Bonus Registration Form](07-bonus-registration-form.png)
 
 ### 08. Purchase Confirmation Page
 Gives post-purchase instructions and the next step.
 
-![Purchase Confirmation Page](08-purchase-confirmation-page.webp)
+![Purchase Confirmation Page](08-purchase-confirmation-page.png)
 
 ### 09. Amazon Receipt Upload Form
 Lets customers submit their Amazon purchase confirmation for verification.
 
-![Amazon Receipt Upload Form](09-amazon-receipt-upload-form.webp)
+![Amazon Receipt Upload Form](09-amazon-receipt-upload-form.png)
 
 ### 10. Bonus Confirmation Page
 Confirmation page for customers completing bonus verification.
 
-![Bonus Confirmation Page](10-bonus-confirmation-page.webp)
+![Bonus Confirmation Page](10-bonus-confirmation-page.png)
 
 ---
 
@@ -102,7 +102,7 @@ Confirmation page for customers completing bonus verification.
 ### 11. Sales Pipeline
 **Stages:** Pre-Purchase → Proof Submitted → Verified Buyer + Bonus Sent → Booked Call
 
-![Sales Pipeline](11-sales-pipeline.webp)
+![Sales Pipeline](11-sales-pipeline.png)
 
 ---
 
