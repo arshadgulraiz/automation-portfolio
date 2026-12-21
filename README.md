@@ -156,3 +156,16 @@ Let's connect and build something meaningful.
 **Gulraiz Arshad | CRM • Automation • AI • Integrations**
 
 </p>
+
+## 🤝 Let's Connect
+
+I'm open to freelance opportunities, agency partnerships, and collaborations.
+
+\<p align="center">   \<a href="[https://github.com/arshadgulraiz](https://github.com/arshadgulraiz)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/gulraiz-arshad-crm/](https://www.linkedin.com/in/gulraiz-arshad-crm/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/gulraiz.automation/](https://www.instagram.com/gulraiz.automation/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \*\*⚡ Automate Smarter. Work Better. Scale Faster.\*\*
+\</p>
+
