@@ -1,62 +1,75 @@
-# 📅 GoHighLevel – Smart Calendar Booking & Appointment Automation
+<div align="center">
 
-An automated appointment booking and scheduling system built with GoHighLevel to manage calendar events, appointment confirmations, and customer communication through structured workflows.
+# 📅 Smart Calendar Booking & Appointment Automation
+
+**Appointment booking, confirmations and follow-ups automated in GoHighLevel.**
+
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-171717?style=for-the-badge)
+![Calendar](https://img.shields.io/badge/Calendar-Automation-6D00CC?style=for-the-badge)
+![Messaging](https://img.shields.io/badge/Email-SMS-0A66C2?style=for-the-badge)
+
+</div>
+
+---
 
 ## 🎯 Project Overview
 
-Designed a calendar automation workflow that handles multiple appointment-related triggers, evaluates booking conditions, and executes corresponding communication and follow-up actions.
-
-The system uses conditional logic, workflow branches, and scheduled actions to organize appointment management.
-
-## 🛠️ Technology Stack
-
-- **Platform:** GoHighLevel
-- **Automation:** Workflow Builder
-- **Scheduling:** Calendar Triggers
-- **Logic:** Conditional Branching
-- **Communication:** Email & SMS Automation
-
-## ⚙️ Key Features
-
-- Multiple calendar booking triggers.
-- Appointment condition evaluation.
-- Conditional workflow routing.
-- Automated email notifications.
-- Automated SMS communication.
-- Scheduled follow-up sequences.
-- Structured appointment handling.
+A calendar automation workflow that handles multiple appointment-related triggers, evaluates booking conditions and runs the matching communication and follow-up actions. Conditional logic, workflow branches and scheduled actions keep appointment management organized.
 
 ## 🔄 Workflow Architecture
 
-**Calendar Booking → Trigger Detection → Conditional Evaluation → Automated Communication → Follow-up Actions**
+```mermaid
+flowchart LR
+    A["📅 Calendar Booking"] --> B["⚡ Trigger Detection"]
+    B --> C{"🔀 Conditional Evaluation"}
+    C --> D["📨 Email and SMS"]
+    D --> E["⏳ Follow-up Actions"]
+```
+
+## 🛠️ Technology Stack
+
+| Area | Used |
+|---|---|
+| **Platform** | GoHighLevel |
+| **Automation** | Workflow Builder |
+| **Scheduling** | Calendar triggers |
+| **Logic** | Conditional branching |
+| **Communication** | Email and SMS automation |
+
+## ⚙️ Key Features
+
+- Multiple calendar booking triggers
+- Appointment condition evaluation and routing
+- Automated email and SMS notifications
+- Scheduled follow-up sequences
+- Structured appointment handling
+
+---
 
 ## 📸 Implementation Screenshots
 
 ### 01. Complete Calendar Booking Workflow
-
-![Calendar Booking Overview](01-calendar-booking-overview.webp)
+![Complete calendar booking workflow](1-complete.png)
 
 ### 02. Conditional Booking Logic
-
-![Calendar Booking Logic](02-calendar-booking-logic.webp)
+![Conditional booking logic](2-logic.png)
 
 ### 03. Scheduling and Follow-up Sequence
-
-![Calendar Scheduling](03-calendar-scheduling-sequence.webp)
-
-## 💡 Skills Demonstrated
-
-- GoHighLevel Calendar Automation
-- Workflow Design
-- Conditional Logic
-- Appointment Management
-- Email & SMS Integration
-- Automated Scheduling
+![Scheduling and follow-up sequence](3-followup.png)
 
 ---
 
-**Project Category:** CRM Automation | Appointment Scheduling
+## 💡 Skills Demonstrated
 
-**Platform:** GoHighLevel
+`GoHighLevel Calendar Automation` `Workflow Design` `Conditional Logic` `Appointment Management` `Email & SMS Integration` `Automated Scheduling`
 
+---
+
+**Category:** CRM Automation • Appointment Scheduling  
 **Focus:** Calendar Management • Booking Logic • Communication Automation
+
+<div align="center">
+
+**Built by [Gulraiz Arshad](https://github.com/arshadgulraiz)** | [LinkedIn](https://www.linkedin.com/in/gulraiz-arshad-crm/)
+
+</div>
