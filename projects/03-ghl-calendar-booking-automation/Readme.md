@@ -49,13 +49,13 @@ flowchart LR
 ## 📸 Implementation Screenshots
 
 ### 01. Complete Calendar Booking Workflow
-![Complete calendar booking workflow](1-complete.png)
+![Complete calendar booking workflow](Calendar%20Booking%20automation.PNG)
 
 ### 02. Conditional Booking Logic
-![Conditional booking logic](2-logic.png)
+![Conditional booking logic](Calendar%20Booking%20Automation%281.%20Deep%20dive%29.PNG)
 
 ### 03. Scheduling and Follow-up Sequence
-![Scheduling and follow-up sequence](3-followup.png)
+![Scheduling and follow-up sequence](Calendar%20Scheduling.PNG)
 
 ---
 
