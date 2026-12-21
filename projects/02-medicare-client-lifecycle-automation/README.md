@@ -58,7 +58,7 @@ flowchart TD
 
 ### Complete Workflow
 
-![Complete Medicare onboarding workflow](1-Complete.png)
+![Complete Medicare onboarding workflow](1-%20Complete.png)
 
 <details>
 <summary><b>🔍 Click to view zoomed sections</b></summary>
