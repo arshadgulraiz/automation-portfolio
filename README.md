@@ -131,17 +131,12 @@ I focus on understanding business requirements first, designing the right soluti
 
 ---
 
-## 🤝 Let's Connect
-
+🤝 Let's Connect
 I'm open to freelance opportunities, agency partnerships, and collaborations.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arshadgulraiz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulraiz-arshad-crm/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gulraiz.automation/)
+<p align="center">   <a href="https://github.com/arshadgulraiz">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <a href="https://www.linkedin.com/in/gulraiz-arshad-crm/">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <a href="https://www.instagram.com/gulraiz.automation/">     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />   </a> </p>
 
----
-
-<p align="center">
+<p align="center">   **⚡ Automate Smarter. Work Better. Scale Faster.** </p>
 
 ⚡ **Automate Smarter. Work Better. Scale Faster.**
 
