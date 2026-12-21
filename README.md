@@ -131,23 +131,23 @@ I focus on understanding business requirements first, designing the right soluti
 
 ---
 
-## 🤝 Let's Work Together
+## 🤝 Let's Connect
 
-I'm interested in collaborating with:
+I'm open to freelance opportunities, agency partnerships, and collaborations.
 
-- CRM and automation agencies.
-- Businesses looking to automate operations.
-- SaaS companies and digital agencies.
-- Entrepreneurs and growing businesses.
-- Teams building AI-powered business solutions.
-
-### Have a project in mind?
-
-Let's connect and build something meaningful.
-
-[![GitHub](https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/arshadgulraiz)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arshadgulraiz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulraiz-arshad-crm/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gulraiz.automation/)
 
 ---
+
+<p align="center">
+
+⚡ **Automate Smarter. Work Better. Scale Faster.**
+
+**Gulraiz Arshad | CRM • Automation • AI • Integrations**
+
+</p>
 
 <p align="center">
 
@@ -156,16 +156,3 @@ Let's connect and build something meaningful.
 **Gulraiz Arshad | CRM • Automation • AI • Integrations**
 
 </p>
-
-## 🤝 Let's Connect
-
-I'm open to freelance opportunities, agency partnerships, and collaborations.
-
-\<p align="center">   \<a href="[https://github.com/arshadgulraiz](https://github.com/arshadgulraiz)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/gulraiz-arshad-crm/](https://www.linkedin.com/in/gulraiz-arshad-crm/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/gulraiz.automation/](https://www.instagram.com/gulraiz.automation/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \*\*⚡ Automate Smarter. Work Better. Scale Faster.\*\*
-\</p>
-
