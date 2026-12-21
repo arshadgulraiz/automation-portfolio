@@ -153,8 +153,13 @@ I'm open to **freelance opportunities, agency partnerships, remote positions, an
 
 <div align="center">
 
-[![Connect on LinkedIn](https://img.shields.io/badge/Let's_Talk-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulraiz-arshad-crm/)
+[![GitHub](https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arshadgulraiz)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulraiz-arshad-crm/)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gulraiz.automation/)
+
+</div>
 ### ⚡ Automate Smarter. Work Better. Scale Faster.
 
 **Gulraiz Arshad | CRM • Automation • AI • Integrations**
