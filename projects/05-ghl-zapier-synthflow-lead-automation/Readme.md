@@ -50,7 +50,7 @@ Receives incoming lead information and separates prospects into two paths, each 
 - **Lead Says Yes:** interested prospects
 - **Lead Not Interested:** non-interested prospects
 
-![Zapier Lead Routing](01-zapier-lead-routing.png)
+![Zapier Lead Routing](01-zapier-lead-routing.PNG)
 
 ### 02. GoHighLevel: Interested Lead Workflow
 Processes interested leads received through the inbound webhook.
@@ -61,7 +61,7 @@ Processes interested leads received through the inbound webhook.
 - Wait and evaluate contact conditions
 - Trigger automated SMS
 
-![GoHighLevel: Interested Lead Workflow](02-ghl-interested-lead-workflow.png)
+![GoHighLevel: Interested Lead Workflow](02-ghl-interested-lead-workflow.PNG)
 
 ### 03. GoHighLevel: Not Interested Lead Workflow
 Handles prospects the AI voice agent identified as not interested.
@@ -72,7 +72,7 @@ Handles prospects the AI voice agent identified as not interested.
 - Evaluate contact conditions
 - Trigger the relevant SMS follow-up
 
-![GoHighLevel: Not Interested Lead Workflow](03-ghl-not-interested-workflow.png)
+![GoHighLevel: Not Interested Lead Workflow](03-ghl-not-interested-workflow.PNG)
 
 ### 04. Synthflow: Call Completed Workflow
 Uses the Synthflow call completion event to start the integration.
@@ -81,7 +81,7 @@ Uses the Synthflow call completion event to start the integration.
 - Trigger an HTTP request
 - Send call information to the connected automation system
 
-![Synthflow: Call Completed Workflow](04-synthflow-call-completed.png)
+![Synthflow: Call Completed Workflow](04-synthflow-call-completed.PNG)
 
 ### 05. Synthflow + Zapier Integration
 Connects Synthflow call outcomes with Zapier's conditional routing.
@@ -91,7 +91,7 @@ Connects Synthflow call outcomes with Zapier's conditional routing.
 - Apply path conditions and filters
 - Send lead data through webhooks to GoHighLevel
 
-![Synthflow + Zapier Integration](05-synthflow-zapier-integration.png)
+![Synthflow + Zapier Integration](05-synthflow-zapier-integration.PNG)
 
 ---
 
