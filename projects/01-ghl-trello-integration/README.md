@@ -62,17 +62,14 @@ A separate board for prioritizing work and keeping it visible:
 
 ## 📸 Project Screenshots
 
-### Webinar & Sales Management
-![Trello sales and webinar board](images/sales-board.png)
+### Trello Board
+![Trello board](./Trello.png)
 
 ### Webinar Registration Form
-![GoHighLevel webinar registration form](images/registration-form.png)
+![GoHighLevel webinar registration form](./GHL%20Form.png)
 
 ### Production Scheduling
-![Google Calendar production schedule](images/calendar.png)
-
-### Operations Management
-![Trello operations board](images/operations-board.png)
+![Google Calendar production schedule](./Production%20Testing.png)
 
 ---
 
