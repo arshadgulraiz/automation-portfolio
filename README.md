@@ -1,24 +1,24 @@
-# 👋 Hi, I'm Gulraiz Arshad
+<div align="center">
 
-### CRM Specialist | Automation Expert | AI Workflow Builder
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D00CC,100:00A1E0&height=200&section=header&text=Gulraiz%20Arshad&fontSize=55&fontColor=ffffff&fontAlignY=38" width="100%" alt="Gulraiz Arshad" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/CRM-Solutions-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Business-Automation-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-Workflows-green?style=for-the-badge" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=600&lines=CRM+Specialist;Automation+Expert;AI+Workflow+Builder" alt="CRM Specialist, Automation Expert, AI Workflow Builder" />
 
 **Turning complex business processes into intelligent, automated systems.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulraiz-arshad-crm/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gulraiz.automation/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arshadgulraiz)
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a CRM and Automation Specialist passionate about building intelligent business systems that simplify operations, improve customer experiences, and help businesses scale.
+I'm a **CRM and Automation Specialist** who builds intelligent business systems that simplify operations, improve customer experiences, and help businesses scale.
 
-I work across multiple CRM platforms, automation tools, AI solutions, and third-party integrations to design systems that eliminate repetitive tasks and create efficient business workflows.
-
-My approach combines technical implementation, business process understanding, and automation strategy to deliver practical solutions.
+I work across CRM platforms, automation tools, AI solutions, and third-party integrations to eliminate repetitive tasks and create efficient workflows. My approach combines technical implementation, business process understanding, and automation strategy.
 
 ---
 
@@ -42,33 +42,33 @@ My approach combines technical implementation, business process understanding, a
 
 ---
 
-## 🛠️ Technology & Tools
+## 🛠️ Tech Stack
 
-### CRM Platforms
+### 💼 CRM Platforms
 
 ![GoHighLevel](https://img.shields.io/badge/GoHighLevel-171717?style=for-the-badge)
 ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Zoho CRM](https://img.shields.io/badge/Zoho_CRM-E42527?style=for-the-badge)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge)
+![Zoho CRM](https://img.shields.io/badge/Zoho_CRM-E42527?style=for-the-badge&logo=zoho&logoColor=white)
 ![Pipedrive](https://img.shields.io/badge/Pipedrive-25292C?style=for-the-badge)
 
-### Automation & Integration
+### ⚡ Automation & Integration
 
-![Make](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge)
+![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
 ![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge)
-![APIs](https://img.shields.io/badge/API_Integrations-333333?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![API Integrations](https://img.shields.io/badge/API_Integrations-333333?style=for-the-badge)
 ![Webhooks](https://img.shields.io/badge/Webhooks-444444?style=for-the-badge)
 
-### AI & Development
+### 🤖 AI & Development
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
 ![Google AI](https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-008080?style=for-the-badge)
 
-### Marketing & Business Platforms
+### 📈 Marketing & Business Platforms
 
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
@@ -77,73 +77,88 @@ My approach combines technical implementation, business process understanding, a
 ![Systeme.io](https://img.shields.io/badge/Systeme.io-555555?style=for-the-badge)
 ![HoneyBook](https://img.shields.io/badge/HoneyBook-333333?style=for-the-badge)
 
+### 📧 Communication & Productivity
+
+`Gmail` `Google Sheets` `Google Drive` `Dropbox` `Airtable` `Jotform` `Mailrelay` `Email Automation` `SMS Automation`
+
 ---
 
 ## 🔥 Featured Projects
 
 ### 📩 01. Multi-Inbox Recruitment & Funding Automation
 
-**Tech Stack:** Make.com | Gmail | Dropbox | Google Sheets | AI
+**Tech Stack:** `Make.com` `Gmail` `Dropbox` `Google Sheets` `AI`
 
-Designed a multi-workflow automation system to streamline recruitment, information, and funding inbox operations.
+A multi-workflow system that streamlines recruitment, information, and funding inbox operations.
 
-**Key Features:**
-- Automated email categorization and routing.
-- Recruitment role detection and application processing.
-- CV organization and document filing.
-- Duplicate application protection.
-- Funding opportunity classification and information extraction.
-- Structured applicant and opportunity tracking.
+```mermaid
+flowchart LR
+    A[📨 Incoming Email] --> B{🤖 AI Classification}
+    B --> C[👥 Recruitment Inbox]
+    B --> D[ℹ️ Information Inbox]
+    B --> E[💰 Funding Inbox]
+    C --> F[📁 CV Filing & Applicant Tracking]
+    D --> G[🔀 Automated Routing]
+    E --> H[📊 Data Extraction & Opportunity Tracking]
+```
+
+- Automated email categorization and routing
+- Recruitment role detection and application processing
+- CV organization and document filing
+- Duplicate application protection
+- Funding opportunity classification and information extraction
+- Structured applicant and opportunity tracking
 
 ### ⚙️ 02. CRM & Lead Management Systems
 
-**Tech Stack:** GoHighLevel | HubSpot | CRM Platforms
+**Tech Stack:** `GoHighLevel` `HubSpot` `CRM Platforms`
 
-CRM implementation and customization focused on improving lead management, customer communication, and sales operations.
+CRM implementation and customization to improve lead management, customer communication, and sales operations.
 
-**Key Features:**
-- CRM configuration and customization.
-- Sales pipeline development.
-- Lead capture and organization.
-- Workflow automation.
-- Automated customer communication.
+- CRM configuration and customization
+- Sales pipeline development
+- Lead capture and organization
+- Contact management and segmentation
+- Workflow automation
+- Automated customer communication
 
 ### 🤖 03. AI-Powered Business Workflows
 
-**Tech Stack:** AI Models | Make.com | APIs | Webhooks
+**Tech Stack:** `AI Models` `Make.com` `APIs` `Webhooks`
 
-Intelligent business workflows designed to process information, classify incoming data, and reduce repetitive manual tasks.
+Intelligent workflows that process information, classify incoming data, and reduce repetitive manual tasks.
 
-**Key Features:**
-- AI-based email classification.
-- Structured information extraction.
-- Automated business communication.
-- Intelligent workflow routing.
-- Third-party application integrations.
+- AI-based email classification
+- Structured information extraction
+- Automated business communication
+- Intelligent workflow routing
+- Third-party application integrations
 
 ---
 
 ## 🔄 My Working Process
 
-**01. Understand** → **02. Plan** → **03. Build** → **04. Integrate** → **05. Test** → **06. Optimize**
+```mermaid
+flowchart LR
+    A[01. Understand] --> B[02. Plan] --> C[03. Build] --> D[04. Integrate] --> E[05. Test] --> F[06. Optimize]
+```
 
-I focus on understanding business requirements first, designing the right solution, implementing the workflow, testing real-world scenarios, and continuously improving the system.
-
----
+I start by understanding the business requirements, design the right solution, build the workflow, test real-world scenarios, and keep improving the system.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to freelance opportunities, agency partnerships, remote positions, and collaborations.
+I'm open to **freelance opportunities, agency partnerships, remote positions, and collaborations.**
 
-\<p align="center">   \<a href="[https://github.com/arshadgulraiz](https://github.com/arshadgulraiz)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/gulraiz-arshad-crm/](https://www.linkedin.com/in/gulraiz-arshad-crm/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/gulraiz.automation/](https://www.instagram.com/gulraiz.automation/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
+<div align="center">
 
----
+[![Connect on LinkedIn](https://img.shields.io/badge/Let's_Talk-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulraiz-arshad-crm/)
 
-\<p align="center">
-&#x20; ⚡ \*\*Automate Smarter. Work Better. Scale Faster.\*\*
+### ⚡ Automate Smarter. Work Better. Scale Faster.
 
 **Gulraiz Arshad | CRM • Automation • AI • Integrations**
 
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D00CC,100:00A1E0&height=110&section=footer" width="100%" alt="" />
+
+</div>
