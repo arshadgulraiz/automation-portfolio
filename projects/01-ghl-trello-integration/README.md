@@ -63,13 +63,13 @@ A separate board for prioritizing work and keeping it visible:
 ## 📸 Project Screenshots
 
 ### Trello Board
-![Trello board](./Trello.png)
+![Trello board](./ghl-trello/Trello.png)
 
 ### Webinar Registration Form
-![GoHighLevel webinar registration form](./GHL%20Form.png)
+![GoHighLevel webinar registration form](./ghl-trello/GHL%20Form.png)
 
 ### Production Scheduling
-![Google Calendar production schedule](./Production%20Testing.png)
+![Google Calendar production schedule](./ghl-trello/Production%20Testing.png)
 
 ---
 
