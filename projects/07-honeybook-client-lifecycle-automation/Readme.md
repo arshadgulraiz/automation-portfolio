@@ -56,7 +56,7 @@ flowchart TD
 - Moves the lead into the New Lead pipeline stage
 - Sends an automated welcome email after a short delay
 
-![Discovery Call → Lead Capture](screenshots/01-discovery-call-lead-capture.png)
+![Discovery Call → Lead Capture](screenshots/1.%20Discovery%20Call%20Lead%20Capture.PNG)
 
 ### 02. Post-Discovery Call → Proposal Follow-Up
 
@@ -66,7 +66,7 @@ flowchart TD
 - Tracks proposal viewing activity
 - Sends conditional follow-up emails when proposals remain unviewed
 
-![Post-Discovery Call → Proposal Follow-Up](screenshots/02-proposal-follow-up.png)
+![Post-Discovery Call → Proposal Follow-Up](screenshots/2.%20Post-Discovery%20Call%20%E2%86%92%20Send%20Proposal.PNG)
 
 ### 03. Proposal Accepted → Contract & Payment
 
@@ -76,7 +76,7 @@ flowchart TD
 - Sends a welcome email
 - Moves the project into the Active Client stage
 
-![Proposal Accepted → Contract & Payment](screenshots/03-contract-and-payment.png)
+![Proposal Accepted → Contract & Payment](screenshots/3.%20Proposal%20Accepted%20%E2%86%92%20Contract%20Signed%20%26%20Payment%20Made.PNG)
 
 ### 04. Session Reminders
 
@@ -84,7 +84,7 @@ flowchart TD
 - Sends automated reminder emails
 - Keeps clients informed about upcoming appointments
 
-![Session Reminders](screenshots/04-session-reminders.png)
+![Session Reminders](screenshots/4.%20Session%20Reminders%2024h%20before.PNG)
 
 ### 05. Post-Session Follow-Up
 
@@ -92,7 +92,7 @@ flowchart TD
 - Sends an automated post-session email
 - Maintains communication after appointments
 
-![Post-Session Follow-Up](screenshots/05-post-session-follow-up.png)
+![Post-Session Follow-Up](screenshots/5.%20Post-Session%20Follow-Up.PNG)
 
 ### 06. Client Offboarding & Testimonial Request
 
@@ -100,7 +100,7 @@ flowchart TD
 - Includes a short waiting period
 - Sends a coaching reflection and testimonial request form
 
-![Client Offboarding & Testimonial Request](screenshots/06-offboarding-testimonial-request.png)
+![Client Offboarding & Testimonial Request](screenshots/6.%20Offboarding%20Testimonial%20Request.PNG)
 
 ### 07. Free Session Booking Confirmation
 
@@ -108,14 +108,14 @@ flowchart TD
 - Applies the relevant project tag
 - Sends an automated booking confirmation email
 
-![Free Session Booking Confirmation](screenshots/07-booking-confirmation.png)
+![Free Session Booking Confirmation](screenshots/7.%20Free%20Session%20Booking%20Confirmation.PNG)
 
 ### 08. Free Discovery Call Follow-Up
 
 - Triggered three hours after a discovery session ends
 - Automatically sends the coaching session contract and invoice
 
-![Free Discovery Call Follow-Up](screenshots/08-discovery-call-follow-up.png)
+![Free Discovery Call Follow-Up](screenshots/8.%20Free%20discovery%20Call%20follow%20up%20Email.PNG)
 
 ### 09. Testimonial Feedback Automation
 
@@ -124,7 +124,7 @@ flowchart TD
 - Uses conditional branches to manage testimonial engagement
 - Sends thank-you and follow-up emails based on the workflow conditions
 
-![Testimonial Feedback Automation](screenshots/09-testimonial-feedback.png)
+![Testimonial Feedback Automation](screenshots/9.%20Testimonial%20Feedback%20form.PNG)
 
 ---
 
