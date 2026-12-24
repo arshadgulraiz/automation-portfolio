@@ -135,10 +135,11 @@ It provides a foundation for reducing manual data handling, streamlining publish
 
 ## 📸 Workflow Screenshot
 
-![Buildium Facebook Auto Posting Workflow](buildium-facebook-auto-posting/buildium-facebook-workflow.png)
+<div align="center">
 
----
+![Buildium Facebook Auto Posting Workflow](buildium-facebook-auto-posting/N8n%20Buildium%20Facebook.PNG)
 
+</div>
 <div align="center">
 
 **Category:** Real Estate & Social Media Automation
