@@ -146,7 +146,7 @@ Each stage uses a timed wait followed by the matching communication actions.
 
 ### ⏰ Webinar Reminder Workflow
 
-![Complete webinar reminder workflow](webinar-reminder-complete.png)
+![Complete webinar reminder workflow](Wbinar%20Reminder.png)
 
 <details>
 <summary><b>🔍 Click to view zoomed sections</b></summary>
