@@ -58,25 +58,25 @@ flowchart TD
 
 ### Complete Workflow
 
-![Complete Medicare onboarding workflow](1-%20Complete.png)
+![Complete Medicare onboarding workflow](./medicare-client-lifecycle/1-%20Complete.png)
 
 <details>
 <summary><b>🔍 Click to view zoomed sections</b></summary>
 
 #### 01. Application Trigger and Initial Communication
-![Onboarding section 1](1-1.png)
+![Onboarding section 1](./medicare-client-lifecycle/1-1.png)
 
 #### 02. Relationship Building and Follow-ups
-![Onboarding section 2](1-2.png)
+![Onboarding section 2](./medicare-client-lifecycle/1-2.png)
 
 #### 03. Client Preparation and Policy Delivery
-![Onboarding section 3](1-3.png)
+![Onboarding section 3](./medicare-client-lifecycle/1-3.png)
 
 #### 04. Education, Support and Relationship Reinforcement
-![Onboarding section 4](1-4.png)
+![Onboarding section 4](./medicare-client-lifecycle/1-4.png)
 
 #### 05. Satisfaction Check and Retention Transition
-![Onboarding section 5](1-5.png)
+![Onboarding section 5](./medicare-client-lifecycle/1-5.png)
 
 </details>
 
@@ -94,7 +94,7 @@ flowchart TD
 - Follow-up for outstanding materials
 - Contact tag management and workflow cleanup
 
-![Policy delivery reply handling workflow](2-Complete.png)
+![Policy delivery reply handling workflow](./medicare-client-lifecycle/2-Complete.png)
 
 ---
 
@@ -111,7 +111,7 @@ flowchart TD
 - Contact status management
 - Workflow transition and completion
 
-![Policy delivery no reply workflow](3-Complete.png)
+![Policy delivery no reply workflow](./medicare-client-lifecycle/3-Complete.png)
 
 ---
 
@@ -127,7 +127,7 @@ flowchart TD
 - Automated retention communication
 - Consistent follow-up and long-term relationship management
 
-![Quarterly member retention workflow](4-Complete.png)
+![Quarterly member retention workflow](./medicare-client-lifecycle/4-Complete.png)
 
 ---
 
