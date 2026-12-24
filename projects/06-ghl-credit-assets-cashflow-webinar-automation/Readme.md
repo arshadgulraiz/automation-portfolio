@@ -140,20 +140,24 @@ Each stage uses a timed wait followed by the matching communication actions.
 
 ![Registration popup](Contact-%20Popup.png)
 
-### ⏰ Webinar Automation Workflow
+### 📝 Webinar Registration Workflow
 
-![Complete webinar automation workflow](CAC%20webinar.png)
+![Webinar registration workflow](CAC%20webinar.png)
+
+### ⏰ Webinar Reminder Workflow
+
+![Complete webinar reminder workflow](Webinar%20Reminder.png)
 
 <details>
 <summary><b>🔍 Click to view zoomed sections</b></summary>
 
-![Workflow part 1](Wbinar%20Reminder%201.1.png)
+![Reminder workflow part 1](Wbinar%20Reminder%201.1.png)
 
-![Workflow part 2](Wbinar%20Reminder%201.2.png)
+![Reminder workflow part 2](Wbinar%20Reminder%201.2.png)
 
-![Workflow part 3](Wbinar%20Reminder%201.3.png)
+![Reminder workflow part 3](Wbinar%20Reminder%201.3.png)
 
-![Workflow part 4](Wbinar%20Reminder%201.4.png)
+![Reminder workflow part 4](Wbinar%20Reminder%201.4.png)
 
 </details>
 
