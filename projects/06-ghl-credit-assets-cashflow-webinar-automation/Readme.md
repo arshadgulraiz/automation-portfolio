@@ -116,10 +116,7 @@ Each stage uses a timed wait followed by the matching communication actions.
 
 ## 📸 Screenshots
 
-### Landing Page
-
-<details>
-<summary><b>🔍 Click to view all landing page sections</b></summary>
+### 🌐 Landing Page
 
 ![Landing page section 1](Home1.png)
 
@@ -139,22 +136,28 @@ Each stage uses a timed wait followed by the matching communication actions.
 
 ![Landing page section 9](Home9.png)
 
-</details>
+### 📝 Registration Popup
 
-### Registration Popup
 ![Registration popup](Contact-%20Popup.png)
 
-### Webinar Registration Workflow
-![Webinar registration workflow](CAC%20webinar.png)
+### ⏰ Webinar Automation Workflow
 
-### Webinar Reminder Workflow
-![Webinar reminder workflow part 1](Wbinar%20Reminder%201.1.png)
+![Complete webinar automation workflow](CAC%20webinar.png)
 
-![Webinar reminder workflow part 2](Wbinar%20Reminder%201.2.png)
+<details>
+<summary><b>🔍 Click to view zoomed sections</b></summary>
 
-![Webinar reminder workflow part 3](Wbinar%20Reminder%201.3.png)
+![Workflow part 1](Wbinar%20Reminder%201.1.png)
 
-![Webinar reminder workflow part 4](Wbinar%20Reminder%201.4.png)
+![Workflow part 2](Wbinar%20Reminder%201.2.png)
+
+![Workflow part 3](Wbinar%20Reminder%201.3.png)
+
+![Workflow part 4](Wbinar%20Reminder%201.4.png)
+
+</details>
+
+---
 
 ---
 
