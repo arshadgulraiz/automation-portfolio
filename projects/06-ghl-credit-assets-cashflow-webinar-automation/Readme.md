@@ -147,12 +147,14 @@ Each stage uses a timed wait followed by the matching communication actions.
 ### Webinar Registration Workflow
 ![Webinar registration workflow](CAC%20webinar.png)
 
----
+### Webinar Reminder Workflow
+![Webinar reminder workflow part 1](Wbinar%20Reminder%201.1.png)
 
-## 🎥 Project Demonstration
+![Webinar reminder workflow part 2](Wbinar%20Reminder%201.2.png)
 
-- ▶️ [Website walkthrough](Cedit%20Asset%20Cashflow.mp4)
-- ▶️ [Webinar reminder automation walkthrough](Webinar%20Reminder.mp4)
+![Webinar reminder workflow part 3](Wbinar%20Reminder%201.3.png)
+
+![Webinar reminder workflow part 4](Wbinar%20Reminder%201.4.png)
 
 ---
 
