@@ -4,11 +4,7 @@
 
 **Two n8n workflows: a weekly Mailchimp newsletter built from RSS feeds, and a daily multi-source content engine with AI enhancement.**
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
-![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black)
-![Google](https://img.shields.io/badge/Google_Docs_%26_Sheets-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge) ![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black) ![Google](https://img.shields.io/badge/Google_Docs_%26_Sheets-4285F4?style=for-the-badge&logo=google&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
@@ -16,7 +12,12 @@
 
 ## 📌 Project Overview
 
-Two interconnected content automation workflows that reduce manual content operations and create a consistent publishing routine. The system combines scheduled triggers, RSS feeds, API requests, data processing, AI content generation, conditional logic and delivery integrations.
+Two interconnected content automation workflows that reduce manual content operations and create a consistent publishing routine:
+
+- **Weekly Newsletter Automation:** Collects recent RSS articles, builds a newsletter in HTML and creates and sends it as a Mailchimp campaign.
+- **Daily AI Content Engine:** Collects content from several sources, merges it, enhances it with AI and delivers the results to Google Docs, Google Sheets and Gmail.
+
+The system combines scheduled triggers, RSS feeds, API requests, data processing, AI content generation, conditional logic and delivery integrations.
 
 ---
 
@@ -35,21 +36,21 @@ flowchart LR
     G --> H["📧 Send a campaign: Mailchimp"]
 ```
 
-1. **Schedule Trigger:** starts the workflow weekly.
-2. **RSS Read:** retrieves articles from the configured feed.
-3. **PROC: Convert Date:** JavaScript converts publication dates to a usable format.
-4. **Filter Last 7 Days:** keeps only articles from the previous seven days.
-5. **PROC: Build Newsletter HTML:** JavaScript organizes the selected articles into newsletter HTML.
-6. **Create Campaign (HTTP requests):** two HTTP requests to the Mailchimp API create the campaign and prepare it.
-7. **Send a campaign:** the Mailchimp node sends the campaign.
+**How it works:**
 
-![WF1 Weekly Newsletter Automation](ai-content-engine-newsletter/WF1-%20Newsletter%20Automation.png)
+1. **Schedule Trigger:** Starts the workflow weekly.
+2. **RSS Read:** Retrieves articles from the configured feed.
+3. **Convert Date:** JavaScript converts publication dates to a usable format.
+4. **Filter Last 7 Days:** Keeps only articles from the previous seven days.
+5. **Build Newsletter HTML:** JavaScript organizes the selected articles into newsletter HTML.
+6. **Create Campaign:** Two HTTP requests to the Mailchimp API create the campaign and prepare it.
+7. **Send a Campaign:** The Mailchimp node sends the campaign.
 
 ---
 
-## ⚙️ Workflow 2: Daily AI Content Engine (Multi-Source Processing & AI Enhancement)
+## ⚙️ Workflow 2: Daily AI Content Engine
 
-Collects content daily from several sources, merges it, enhances it with AI, and delivers the results to Google Docs, Google Sheets and Gmail.
+Multi-source content processing with AI enhancement. Collects content daily from several sources, merges it, enhances it with AI and delivers the results.
 
 ```mermaid
 flowchart LR
@@ -69,18 +70,18 @@ flowchart LR
     J --> L["📧 Gmail: Send a message"]
 ```
 
-1. **Daily Schedule:** starts the workflow every day and triggers four source branches in parallel.
-2. **Source collection:**
-   - two RSS feed readers
-   - an HTTP request to a website, followed by JavaScript processing
-   - an HTTP request to the Instagram Graph API, followed by two JavaScript processing steps
-3. **Merge:** combines all sources into one dataset.
-4. **Content processing:** JavaScript prepares and organizes the merged content.
-5. **Message a model:** an OpenAI node enhances the content and generates structured output.
-6. **Merge and routing:** the AI output is merged with the source data and passes through JavaScript preparation and a conditional check.
-7. **Delivery:** results are written to **Google Docs** (create and update document), recorded in **Google Sheets** and sent by **Gmail**.
+**How it works:**
 
-![WF2 Daily AI Content Engine](ai-content-engine-newsletter/WF2%20-%20Multi-Source%20Content%20Processing%20%26%20AI%20Enhancement.png)
+1. **Daily Schedule:** Starts the workflow every day and triggers four source branches in parallel.
+2. **Source Collection:**
+   - Two RSS feed readers
+   - An HTTP request to a website, followed by JavaScript processing
+   - An HTTP request to the Instagram Graph API, followed by two JavaScript processing steps
+3. **Merge:** Combines all sources into one dataset.
+4. **Content Processing:** JavaScript prepares and organizes the merged content.
+5. **AI Enhancement:** An OpenAI node enhances the content and generates structured output.
+6. **Merge and Routing:** The AI output is merged with the source data and passes through JavaScript preparation and a conditional check.
+7. **Delivery:** Results are written to Google Docs (create and update document), recorded in Google Sheets and sent by Gmail.
 
 ---
 
@@ -89,32 +90,36 @@ flowchart LR
 | Technology | Purpose |
 |---|---|
 | **n8n** | Workflow automation |
-| **RSS feeds** | Content collection |
-| **HTTP requests** | Website, Instagram Graph API and Mailchimp API calls |
+| **RSS Feeds** | Content collection |
+| **HTTP Requests** | Website, Instagram Graph API and Mailchimp API calls |
 | **OpenAI** | AI content enhancement |
-| **JavaScript** | Date conversion, filtering support, HTML building and data processing |
+| **JavaScript** | Date conversion, HTML building and data processing |
 | **Mailchimp** | Newsletter campaign creation and sending |
-| **Google Docs and Sheets** | Content documents and record keeping |
+| **Google Docs & Sheets** | Content documents and record keeping |
 | **Gmail** | Email delivery |
 
 ## ✨ Key Features
 
-- Scheduled weekly and daily execution
-- Multi-source content collection: RSS, websites and Instagram
-- Recent-content filtering
-- Automated newsletter creation and sending
-- AI-powered content enhancement
-- Conditional routing and multi-branch processing
-- Automated document creation, record keeping and email delivery
+- Scheduled weekly and daily execution.
+- Multi-source content collection from RSS, websites and Instagram.
+- Recent-content filtering.
+- Automated newsletter creation and sending.
+- AI-powered content enhancement.
+- Conditional routing and multi-branch processing.
+- Automated document creation, record keeping and email delivery.
 
-## 🎯 Project Objectives
+## 💼 Business Value
 
-- Automate repetitive content research and preparation
-- Reduce manual newsletter creation
-- Generate and enhance content with AI
-- Establish consistent content workflows
-- Connect content operations with external platforms
-- Improve content production efficiency
+This system reduces repetitive content operations and creates a structured, repeatable publishing process.
+
+It helps organizations:
+
+- Reduce manual research and newsletter preparation.
+- Keep newsletters consistent and on schedule.
+- Combine content from several sources automatically.
+- Speed up AI-assisted content production.
+- Keep content records organized in Google Docs and Sheets.
+- Connect content operations with external platforms.
 
 ## 💡 Skills Demonstrated
 
@@ -122,11 +127,28 @@ flowchart LR
 
 ---
 
-**Category:** AI & Workflow Automation • **Platform:** n8n • **Implementation:** Two automated workflows
+## 📸 Workflow Screenshots
 
 <div align="center">
 
-**Developed by [Gulraiz Arshad](https://github.com/arshadgulraiz)**  
+### Workflow 1 – Weekly Newsletter Automation
+
+<img src="ai-content-engine-newsletter/WF1-%20Newsletter%20Automation.png" alt="WF1 Weekly Newsletter Automation" width="100%">
+
+### Workflow 2 – Daily AI Content Engine
+
+<img src="ai-content-engine-newsletter/WF2%20-%20Multi-Source%20Content%20Processing%20%26%20AI%20Enhancement.png" alt="WF2 Daily AI Content Engine" width="100%">
+
+</div>
+
+---
+
+<div align="center">
+
+**Category:** AI & Workflow Automation • **Platform:** n8n • **Implementation:** Two Automated Workflows
+
+**Developed by [Gulraiz Arshad](https://github.com/arshadgulraiz)**
+
 CRM Specialist | Automation Expert | AI Workflow Builder
 
 ### ⚡ Automate Smarter. Work Better. Scale Faster.
