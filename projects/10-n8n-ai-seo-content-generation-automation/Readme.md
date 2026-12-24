@@ -122,7 +122,7 @@ flowchart TD
 
 The complete workflow, from the scheduled trigger and Airtable retrieval to AI generation and the separate WordPress publishing branches.
 
-![n8n AI SEO content automation workflow](ai-seo-content-generation/Light_House_N8n.png)
+![n8n AI SEO content automation workflow](ai-seo-content-generation/Light%20House%20N8n.png)
 
 ---
 
