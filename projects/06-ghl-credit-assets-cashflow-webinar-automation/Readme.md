@@ -117,21 +117,42 @@ Each stage uses a timed wait followed by the matching communication actions.
 ## 📸 Screenshots
 
 ### Landing Page
-![Landing page](01-landing-page.png)
 
-### Registration Form
-![Registration form](02-registration-form.png)
+<details>
+<summary><b>🔍 Click to view all landing page sections</b></summary>
 
-### Registration Workflow
-![Registration workflow](03-registration-workflow.png)
+![Landing page section 1](Home1.png)
 
-### Reminder Workflow
-![Reminder workflow](04-reminder-workflow.png)
+![Landing page section 2](Home2.png)
+
+![Landing page section 3](Home3.png)
+
+![Landing page section 4](Home4.png)
+
+![Landing page section 5](Home5.png)
+
+![Landing page section 6](Home6.png)
+
+![Landing page section 7](Home7.png)
+
+![Landing page section 8](Home8.png)
+
+![Landing page section 9](Home9.png)
+
+</details>
+
+### Registration Popup
+![Registration popup](Contact-%20Popup.png)
+
+### Webinar Registration Workflow
+![Webinar registration workflow](CAC%20webinar.png)
+
+---
 
 ## 🎥 Project Demonstration
 
-- Website walkthrough: [Add Loom video link]
-- Automation walkthrough: [Add Loom video link]
+- ▶️ [Website walkthrough](Cedit%20Asset%20Cashflow.mp4)
+- ▶️ [Webinar reminder automation walkthrough](Webinar%20Reminder.mp4)
 
 ---
 
