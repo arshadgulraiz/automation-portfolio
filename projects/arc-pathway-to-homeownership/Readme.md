@@ -113,29 +113,29 @@ A professional financial-services design approach.
 <details open>
 <summary><b>Click to collapse or expand all screenshots</b></summary>
 
-<img src="FOLDER/1.png" alt="ARC Pathway to Homeownership website screenshot 1" width="100%">
+<img src="arc-pathway/1.png" alt="ARC Pathway to Homeownership website screenshot 1" width="100%">
 
-<img src="FOLDER/2.png" alt="ARC Pathway to Homeownership website screenshot 2" width="100%">
+<img src="arc-pathway/2.png" alt="ARC Pathway to Homeownership website screenshot 2" width="100%">
 
-<img src="FOLDER/3.png" alt="ARC Pathway to Homeownership website screenshot 3" width="100%">
+<img src="arc-pathway/3.png" alt="ARC Pathway to Homeownership website screenshot 3" width="100%">
 
-<img src="FOLDER/4.png" alt="ARC Pathway to Homeownership website screenshot 4" width="100%">
+<img src="arc-pathway/4.png" alt="ARC Pathway to Homeownership website screenshot 4" width="100%">
 
-<img src="FOLDER/5.png" alt="ARC Pathway to Homeownership website screenshot 5" width="100%">
+<img src="arc-pathway/5.png" alt="ARC Pathway to Homeownership website screenshot 5" width="100%">
 
-<img src="FOLDER/6.png" alt="ARC Pathway to Homeownership website screenshot 6" width="100%">
+<img src="arc-pathway/6.png" alt="ARC Pathway to Homeownership website screenshot 6" width="100%">
 
-<img src="FOLDER/7.png" alt="ARC Pathway to Homeownership website screenshot 7" width="100%">
+<img src="arc-pathway/7.png" alt="ARC Pathway to Homeownership website screenshot 7" width="100%">
 
-<img src="FOLDER/8.png" alt="ARC Pathway to Homeownership website screenshot 8" width="100%">
+<img src="arc-pathway/8.png" alt="ARC Pathway to Homeownership website screenshot 8" width="100%">
 
-<img src="FOLDER/9.png" alt="ARC Pathway to Homeownership website screenshot 9" width="100%">
+<img src="arc-pathway/9.png" alt="ARC Pathway to Homeownership website screenshot 9" width="100%">
 
-<img src="FOLDER/10.png" alt="ARC Pathway to Homeownership website screenshot 10" width="100%">
+<img src="arc-pathway/10.png" alt="ARC Pathway to Homeownership website screenshot 10" width="100%">
 
-<img src="FOLDER/11.png" alt="ARC Pathway to Homeownership website screenshot 11" width="100%">
+<img src="arc-pathway/11.png" alt="ARC Pathway to Homeownership website screenshot 11" width="100%">
 
-<img src="FOLDER/12.png" alt="ARC Pathway to Homeownership website screenshot 12" width="100%">
+<img src="arc-pathway/12.png" alt="ARC Pathway to Homeownership website screenshot 12" width="100%">
 
 </details>
 
