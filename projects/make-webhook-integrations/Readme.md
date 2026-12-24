@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # 🔗 Make.com Webhook Integrations
 
@@ -57,7 +57,7 @@ flowchart TD
 
 ### Scenario Screenshot
 
-![Make.com Webhook to Google Sheets scenario](./integration-weebhook-googleservices.png)
+![Make.com Webhook to Google Sheets scenario](make/integration-weebhook-googleservices.png)
 
 ---
 
@@ -74,7 +74,7 @@ flowchart TD
 
 ### Scenario Screenshot
 
-![Make.com Webhook to Facebook Pages scenario](./integration-webhook.png)
+![Make.com Webhook to Facebook Pages scenario](make/integration-webhook.png)
 
 ---
 
