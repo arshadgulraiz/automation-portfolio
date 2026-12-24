@@ -124,7 +124,9 @@ The conditional architecture also makes it easier to manage different scenarios 
 
 <div align="center">
 
-![Podcast Social Media Auto Scheduler Workflow](screenshots/115%20Days%20automation.webp)
+<img src="podcast-social-media/115%20Days%20automation.png"
+     alt="Podcast Social Media Automation Workflow"
+     width="100%">
 
 </div>
 
